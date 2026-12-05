@@ -1,5 +1,5 @@
 :root {
-    --mocha-purple: #5900ac;
+    --mocha-purple: #7a55bc;
     --mocha-purple-light: #9310d0;
     --mocha-purple-dark: #34006a;
 
@@ -17,7 +17,7 @@
     --title-bar-bg-inactive: linear-gradient(180deg, #b8adc4 0%, #a99cb8 8%, #a89bb6 94%, #b3a7c0 100%);
     --title-bar-border: #4a02a0;
     --title-bar-border-light: #6a1fce;
-    --taskbar-bg: linear-gradient(180deg, #8a3ff0 0%, #6a12d8 4%, #5900ac 50%, #4c0093 96%, #3d0079 100%);
+    --taskbar-bg: linear-gradient(180deg, #8a3ff0 0%, #6a12d8 4%, #7a55bc 50%, #4c0093 96%, #3d0079 100%);
     --start-btn-bg: linear-gradient(180deg, #a44bff 0%, #6b00d8 45%, #4c009a 55%, #7d00fc 95%);
     --start-btn-bg-active: linear-gradient(180deg, #6b00d8 0%, #4c009a 100%);
 }
@@ -44,7 +44,7 @@ body {
     background-image: url('/bg.png'); 
     background-repeat: repeat;
     background-size: 1920px 1080px;
-    background-color: #5900AC;
+    background-color: #7a55bc;
 }
 
 .desktop-icons {
@@ -517,7 +517,7 @@ body {
     justify-content: flex-end;
     gap: 4px;
     padding: 8px 10px;
-    background: linear-gradient(180deg, #7a1cd8, #5900ac);
+    background: linear-gradient(180deg, #7a1cd8, #7a55bc);
 }
 
 .start-footer button {

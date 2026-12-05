@@ -665,7 +665,7 @@ menu[role=tablist].justified button {
 }
 
 .window {
-    box-shadow: inset -1px -1px #5900ac, inset 1px 1px #5900aa, inset -2px -2px #5900cc, inset 2px 2px #5900aa, inset -3px -3px #5900cc, inset 3px 3px #5900ac;
+    box-shadow: inset -1px -1px #7a55bc, inset 1px 1px #5900aa, inset -2px -2px #5900cc, inset 2px 2px #5900aa, inset -3px -3px #5900cc, inset 3px 3px #7a55bc;
     border-top-left-radius: 8px;
     border-top-right-radius: 8px;
     padding: 0 0 3px;
@@ -674,15 +674,15 @@ menu[role=tablist].justified button {
 
 .title-bar {
     font-family: Trebuchet MS;
-    background: linear-gradient(180deg, #5900ac, #5900aa 8%, #5900cc 40%, #5900ac 88%, #5900aa 93%, #5900cc 95%, #5900ac 96%, #5900cc);
+    background: linear-gradient(180deg, #7a55bc, #5900aa 8%, #5900cc 40%, #7a55bc 88%, #5900aa 93%, #5900cc 95%, #7a55bc 96%, #5900cc);
     padding: 3px 5px 3px 3px;
-    border-top: 1px solid #5900ac;
-    border-left: 1px solid #5900ac;
-    border-right: 1px solid #5900ac;
+    border-top: 1px solid #7a55bc;
+    border-left: 1px solid #7a55bc;
+    border-right: 1px solid #7a55bc;
     border-top-left-radius: 8px;
     border-top-right-radius: 7px;
     font-size: 13px;
-    text-shadow: 1px 1px #5900ac;
+    text-shadow: 1px 1px #7a55bc;
     height: 21px
 }
 
@@ -980,7 +980,7 @@ fieldset {
 
 legend {
     background: transparent;
-    color: #5900ac
+    color: #7a55bc
 }
 
 .field-row {
